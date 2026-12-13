@@ -1,5 +1,5 @@
 plugins {
-    id("no.nav.sykepenger.deployable")
+    id("no.nav.sykepenger.gradle-plugins.deployable")
     // Kreves av ktors Resources-plugin for å generere serializers for @Resource-klassene
     alias(libs.plugins.kotlin.serialization)
     `java-test-fixtures`
@@ -22,11 +22,11 @@ dependencies {
     implementation(libs.ktor.serialization.jackson3)
     implementation(libs.kotlinx.serialization.json)
     implementation(libs.bundles.smiley4.ktor.openapi.tools)
-    implementation(libs.sykepenger.ktor.auth)
-    implementation(libs.sykepenger.logging)
-    implementation(libs.sykepenger.postgres)
-    implementation(libs.sykepenger.leader.election)
-    implementation(libs.sykepenger.outbox)
+    implementation(libs.sp.libs.ktor.auth)
+    implementation(libs.sp.libs.logging)
+    implementation(libs.sp.libs.postgres)
+    implementation(libs.sp.libs.leader.election)
+    implementation(libs.sp.libs.outbox)
     implementation(libs.postgresql)
     implementation(libs.tbd.libs.access.token.provider.texas)
     implementation(libs.tbd.libs.person.pseudo.id)
@@ -40,5 +40,5 @@ dependencies {
     testImplementation(libs.ktor.server.test.host)
     testImplementation(libs.mock.oauth2.server)
     testImplementation(libs.mockk)
-    testImplementation(testFixtures(libs.sykepenger.postgres))
+    testImplementation(testFixtures(libs.sp.libs.postgres))
 }

@@ -1,4 +1,4 @@
-rootProject.name = "helse-sp-vilkarsproving"
+rootProject.name = "sp-vilkarsproving-parent"
 include(
     "migreringer",
     "sp-vilkarsproving",
