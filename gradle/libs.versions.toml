@@ -9,7 +9,7 @@ mockk = "1.14.13"
 smiley4-ktor-openapi-tools = "5.7.0"
 smiley4-schema-kenerator = "2.7.2"
 tbd-libs = "20261213.0952"
-rapidsAndRivers = "2026111908531795074794"
+rapidsAndRivers = "2026120808331796715208"
 sykepengerGradlePlugins = "20261214.0829"
 testcontainers = "2.0.5"
 
@@ -34,7 +34,7 @@ sp-libs-logging = { module = "no.nav.sykepenger.libs:sp-libs-logging", version.r
 sp-libs-postgres = { module = "no.nav.sykepenger.libs:sp-libs-postgres", version.ref = "sp-libs" }
 sp-libs-leader-election = { module = "no.nav.sykepenger.libs:sp-libs-leader-election", version.ref = "sp-libs" }
 sp-libs-outbox = { module = "no.nav.sykepenger.libs:sp-libs-outbox", version.ref = "sp-libs" }
-mock-oauth2-server = "no.nav.security:mock-oauth2-server:8.0.0"
+mock-oauth2-server = "no.nav.security:mock-oauth2-server:8.0.1"
 mockk = { module = "io.mockk:mockk", version.ref = "mockk" }
 smiley4-ktor-openapi = { module = "io.github.smiley4:ktor-openapi", version.ref = "smiley4-ktor-openapi-tools" }
 smiley4-ktor-swagger-ui = { module = "io.github.smiley4:ktor-swagger-ui", version.ref = "smiley4-ktor-openapi-tools" }
